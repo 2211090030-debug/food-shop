@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Food Shop</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial;
+    background:#f2f2f2;
+}
+
+header{
+    background:#ff5722;
+    color:white;
+    text-align:center;
+    padding:20px;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+    padding:20px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 8px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h2{
+    margin:10px 0;
+}
+
+.price{
+    color:red;
+    font-size:22px;
+    font-weight:bold;
+}
+
+button{
+    background:#ff5722;
+    color:white;
+    border:none;
+    padding:12px 20px;
+    border-radius:5px;
+    margin-bottom:15px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+button:hover{
+    background:#e64a19;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+🍔 FOOD SHOP ONLINE
+</header>
+
+<div class="container">
+
+<div class="card">
+<img src="https://source.unsplash.com/400x300/?burger">
+<h2>Burger</h2>
+<p class="price">50.000đ</p>
+<button onclick="order()">Đặt hàng</button>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/400x300/?pizza">
+<h2>Pizza</h2>
+<p class="price">120.000đ</p>
+<button onclick="order()">Đặt hàng</button>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/400x300/?fried-chicken">
+<h2>Gà rán</h2>
+<p class="price">70.000đ</p>
+<button onclick="order()">Đặt hàng</button>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/400x300/?spaghetti">
+<h2>Mì Ý</h2>
+<p class="price">90.000đ</p>
+<button onclick="order()">Đặt hàng</button>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/400x300/?milk-tea">
+<h2>Trà sữa</h2>
+<p class="price">35.000đ</p>
+<button onclick="order()">Đặt hàng</button>
+</div>
+
+<div class="card">
+<img src="https://source.unsplash.com/400x300/?coffee">
+<h2>Cà phê</h2>
+<p class="price">30.000đ</p>
+<button onclick="order()">Đặt hàng</button>
+</div>
+
+</div>
+
+<script>
+
+function order(){
+   window.open("https://docs.google.com/forms/d/e/1FAIpQLScxEoj3tcOVyvKvXZ4EQBm5Bk3p96OXzOix-kA-tBeFvcR_lQ/viewform");
+}
+
+</script>
+
+</body>
+</html>
